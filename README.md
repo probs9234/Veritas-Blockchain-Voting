@@ -2,7 +2,7 @@
 
 A state-of-the-art, tamper-proof electronic voting mechanism built on custom Ethereum smart contracts and authenticated via Zero-Knowledge Proofs (zk-SNARKs). 
 
-![Veritas Demo](https://images.unsplash.com/photo-1639762681485-074b7f4ec651?auto=format&fit=crop&q=80&w=1000)
+![Veritas Demo](https://images.unsplash.com/photo-1639762681485-074b7f4ec651?auto=format&fit=crop&q=80)
 
 ## Features
 
